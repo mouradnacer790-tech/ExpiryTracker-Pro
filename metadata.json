@@ -1,0 +1,7 @@
+{
+  "name": "ExpiryTracker Pro",
+  "description": "Professional expiry date management system for retail, featuring continuous barcode scanning, smart duplication, and offline-first capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
